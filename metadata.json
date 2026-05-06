@@ -1,0 +1,6 @@
+{
+  "name": "VanBeresteyn Futuristic Kiosk",
+  "description": "An immersive, gesture-controlled interactive installation for the VanBeresteyn cultural center, featuring AI-powered movie recommendations and hand-tracking navigation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["AI Recommendations", "Hand Gesture Control", "Interactive Installation"]
+}

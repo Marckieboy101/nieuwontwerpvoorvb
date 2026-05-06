@@ -1,0 +1,22 @@
+{
+  "entities": {
+    "Analytics": {
+      "title": "Kiosk Analytics",
+      "description": "Anonymous usage data from the VanBeresteyn kiosk.",
+      "type": "object",
+      "properties": {
+        "genre": { "type": "string", "description": "Selected movie genre" },
+        "averageResponse": { "type": "number", "description": "Average preference score (0-1)" },
+        "duration": { "type": "number", "description": "Session duration in seconds" },
+        "timestamp": { "type": "string", "format": "date-time", "description": "Server-side timestamp" }
+      },
+      "required": ["genre", "averageResponse", "duration", "timestamp"]
+    }
+  },
+  "firestore": {
+    "analytics/{id}": {
+      "schema": "Analytics",
+      "description": "Collection for session analytics."
+    }
+  }
+}
