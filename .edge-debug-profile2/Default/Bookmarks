@@ -1,0 +1,193 @@
+{
+   "checksum": "1d255319967a08c8d803276e591f7416",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13236292004507204",
+            "date_last_used": "0",
+            "guid": "85f6f18a-4215-4b6a-a36e-cf10eec85e94",
+            "id": "10",
+            "name": "Devine Game bundel kopen? | Bax Music",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.bax-shop.nl/studio-producer-startersets/devine-game-bundel",
+            "visit_count": 0
+         }, {
+            "date_added": "13319833668450934",
+            "date_last_used": "0",
+            "guid": "fc6acb6e-dd00-44d4-adc2-7d24722ab642",
+            "id": "11",
+            "name": "Gmail",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://accounts.google.com/b/0/AddMailService",
+            "visit_count": 0
+         }, {
+            "date_added": "13319833668451614",
+            "date_last_used": "0",
+            "guid": "0af3ea5d-3bb1-43ae-bde9-fd1861beb734",
+            "id": "12",
+            "name": "YouTube",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://youtube.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13319833668451813",
+            "date_last_used": "0",
+            "guid": "ca63ca87-648b-4e9c-8eb5-1ca4629f61f5",
+            "id": "13",
+            "name": "Maps",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://maps.google.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13319834117693149",
+            "date_last_used": "0",
+            "guid": "5db23d4d-94e9-483c-9509-88853788b67c",
+            "id": "14",
+            "name": "Mode nuit Theme nuit - Chrome Web Store",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://chrome.google.com/webstore/detail/eclipse-dark-theme/geokkpbkfpghbjdgbganjkgfhaafmhbo/related?hl=nl",
+            "visit_count": 0
+         }, {
+            "children": [ {
+               "date_added": "13294800197074004",
+               "date_last_used": "0",
+               "guid": "771d3c2d-60d4-4681-8f24-33d4b51dca59",
+               "id": "16",
+               "name": "Lenovo Support",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "http://support.lenovo.com/",
+               "visit_count": 0
+            }, {
+               "date_added": "13294800197084058",
+               "date_last_used": "0",
+               "guid": "3b0647cf-ea1e-4a63-af64-39c3ebc61f26",
+               "id": "17",
+               "name": "Lenovo",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "http://www.lenovo.com/",
+               "visit_count": 0
+            } ],
+            "date_added": "13340721495482534",
+            "date_last_used": "0",
+            "date_modified": "13340721495482534",
+            "guid": "c8bc9726-240e-4f1c-9a92-4f45724061e8",
+            "id": "15",
+            "name": "Lenovo",
+            "source": "unknown",
+            "type": "folder"
+         }, {
+            "date_added": "13414760116439143",
+            "date_last_used": "0",
+            "guid": "c2d0c838-0df6-4b17-8325-7f8a72a23575",
+            "id": "18",
+            "name": "Afstudeerovereenkomst B1.pdf - Adobe cloud storage",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:f4deb27e-ed8a-48dd-8a65-356fd672b984/?guid=29307392-baad-4eae-ae40-ee565f98b45a&location=Home%3AinstalledAppSection&product=Creative+Cloud+Desktop&promoid=952G4NKB&mv=product&mv2=accc&viewer%21megaVerb=group-edit&filetype=application%2Fpdf",
+            "visit_count": 1
+         }, {
+            "date_added": "13415275593558836",
+            "date_last_used": "0",
+            "guid": "7a07b859-581c-4c77-a6e1-e93a82b16e54",
+            "id": "19",
+            "name": "personalia nieuwe stagiair Veendam.pdf",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "file:///C:/Users/Marck/AppData/Local/Temp/25c3f653-a149-41a6-bdcb-c46c1ed94824_attachments.zip.824/personalia%20nieuwe%20stagiair%20Veendam.pdf",
+            "visit_count": 1
+         }, {
+            "date_added": "13422542877250200",
+            "date_last_used": "0",
+            "guid": "3594d0b5-bdfe-4738-9994-a95ee5937b26",
+            "id": "9",
+            "name": "ASUS Software Portal - Exclusive technology",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.asus.com/Software-and-Innovations-Portal/",
+            "visit_count": 0
+         }, {
+            "date_added": "13422542877249639",
+            "date_last_used": "0",
+            "guid": "f6b03e68-1ae7-4821-be67-68ffaf9fd7ff",
+            "id": "8",
+            "name": "MyASUS Software - Get the best from ASUS PC",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.asus.com/ASUS-Software/",
+            "visit_count": 0
+         }, {
+            "date_added": "13422542877248882",
+            "date_last_used": "0",
+            "guid": "5dc4b265-57cc-4ab5-ab45-6b472c8d33cc",
+            "id": "7",
+            "name": "McAfee LiveSafe",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://home.mcafee.com/root/campaign.aspx?cid=247829",
+            "visit_count": 0
+         } ],
+         "date_added": "13422542877073024",
+         "date_last_used": "0",
+         "date_modified": "13422542877250200",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favourites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13422542877073024",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favourites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13422542877073024",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favourites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "workspaces_v2": {
+         "children": [  ],
+         "date_added": "13422542877073024",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "75aa6670-344f-549d-b742-660f029506ab",
+         "id": "5",
+         "name": "Workspaces",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCN2jL/2dAQAAKg4QABgBIAAoBjAAOABAABIAKhhINEtnQ1dod0ZqbkxZQ2o3eHhIVlRRPT1IA6AGDBKOAQgDEokBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiQ1Zjg2MzUwYi0zNzMzLTU0YWItYWU4My0xNjFkYzYxYWY1YmIYACAAKAAwp4j98YYvOMOm08PtL0DDptPD7S9KHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAwj4CYAASrQEIExKoAQocSy9kVkUxZXFaVmorUW1SbW1qaVA0SGN3aDA0PRIkN2EwN2I4NTktNTgxYy00Yzc3LWE2ZTEtZTkzYTgyYjE2ZTU0GAAgACgAMKDAmODEMzi8wpjgxDNAvMKY4MQzShxvSjZvK2NWNFIrRythVGxzNFFHWk54VW5xU009Wh8iHf4xM1lEYXh6dmpTNnZRRTYwbi9Zam91RWhsTzA9ZXdwbKPCPgJgBRKtAQgSEqgBChxRZlFhSnNGSUN5ZlY5VE1vbXA2YXBrcHJMczg9EiRjMmQwYzgzOC0wZGY2LTRiMTctODMyNS03ZjhhNzJhMjM1NzUYACAAKAAw/qGy6sIzOPaisurCM0D2orLqwjNKHEhEYVpZQ0dwYVdEVSt5a0JqbWhUb0JScjNibz1aHyId/TVSbFlNS1JIOHowSEhBTXhRVzE3eENWZEN0Yz1l2jmgnMI+AmAFEo4BCAISiQEKHFljU1RvbnZFU1B3cUNzNEwyY3JWaHY2OEw5OD0SJGY2NjZkZTI2LWQ0NDQtNTEyZi05N2EzLTI2Y2QzNzYwN2Y2MBgAIAAoADCjiP3xhi84+KXTw+0vQPil08PtL0ocb1BWa2h3QlJiVjY1S0NXUjIrSU9OSFdvT3U4PVoAZQAAAADCPgJgABKtAQgPEqgBChxkYUJNWkJQdjl5ejRvZ0I1ZXhONHlXM1BBVEE9EiRjOGJjOTcyNi0yNDBlLTRmMWMtOWE5Mi00ZjQ1NzI0MDYxZTgYACAAKAAwlbrLy88xONjCy8vPMUDYwsvLzzFKHG40TXBqSGNiNkcyMy9ubGMzeWE0ZjN4elJXOD1aHyId+mdrbnBJUXYxZElIa3RocUlXdHFaRzZCeUhiaz1lAAAAAMI+AmAAEq0BCA4SqAEKHDMyRVk0c2YwOGlLQlRGTkN5YVcxNTF1RVJPQT0SJDVkYjIzZDRkLTk0ZTktNDgzYy05NTA5LTg4ODUzNzg4YjY3YxgAIAAoADChycuGxDI45dWr1u4wQOXVq9buMEocNFozQzR6b3g0VDM2OHlGRlR5T0VqSnQyemhrPVofIh30NWNUSU5xcXp0bWwydFFwNDZBQXFxTnlwaDdVPWUAH0dbwj4CYAUSrQEIDBKoAQocUWZrM0Uyb3VUelpzMDB6U3p0OUMybDloYUVvPRIkMGFmM2VhNWQtM2JiMS00M2FlLWJkZTktZmQxODYxYmViNzM0GAAgACgAMKDJy4bEMji21avW7jBAttWr1u4wShwwUUdBTmRGMVYyV3JDYUF6ODBtYXhKSFRwRlE9Wh8iHdFIOUFJTmJYelQ0NmZua0FaZ3MvNFZTQU9FVkU9ZTj5OTPCPgJgBRKsAQgQEqcBChwyeGFXeU1PeVV0UU0xYU9lR3hrMVhKTjh2blk9EiQ3NzFkM2MyZC02MGQ0LTQ2ODEtOGYyNC0zM2Q0YjUxZGNhNTkYACAAKAAwlrrLy88xOP/Cy8vPMUD/wsvLzzFKHE5GZ1VqQ2NlMFZ3M01tcENEVldidUZZRGFsQT1aHiIcTE53ZW1YSDBFSGV0aVMvZ3dRTEhHdy9VeEtRPWUAAAAAwj4CYAUSrQEIDRKoAQocS1doZk9EZld0YVU0WGM0dlpITkJzazg5V2w0PRIkY2E2M2NhODctNjQ4Yi00ZTljLThlYjUtMWNhNDYyOWY2MWY1GAAgACgAMOvhsIbHMzj31KvW7jBA99Sr1u4wShxuTFRPWFBNT1pCaUtTTVIwTkZacnZYZ3F1RGs9Wh8iHehERWlGcW1hczZuMnIzTXN0ZVJHdTFtT3QwTEU9ZfdcFUHCPgJgBRKsAQgKEqcBChxFaHp5NjRjN2VhcVljMEw1TnJTMGdEMEcwV1k9EiQ4NWY2ZjE4YS00MjE1LTRiNmEtYTM2ZS1jZjEwZWVjODVlOTQYACAAKAAwncnLhsQyOL2JzpXhMEC9ic6V4TBKHDZMb1JtRkpzMzVNd0lQN2RvZWJEOW9uWUw3cz1aHiIcREdCaFl1VU5IRVgwMmxuVCtSeEgvZ0ZyUExvPWXUEbO7wj4CYAUSjgEIBRKJAQocd1JCclpMKzZQQTlhdktnak5QN0pYRExjZnZzPRIkMTUyMDQyNDQtNzMxZi01OWQwLTkwMzctMzBiODc4ODA4Y2ViGAAgACgAMI7t+cakMzjW7fnGpDNA1u35xqQzShxubXg2NXNRRHZ4SThUZ0VlditBK250dG9TbjQ9WgBlAAAAAMI+AmAAEq0BCAsSqAEKHGsxWkN5RkJDOWhqWnEzZWZQajVhSE1vd3l6UT0SJGZjNmFjYjZlLWRkMDAtNDRkNC1hZGMyLTdkMjQ3MjJhYjY0MhgAIAAoADCeycuGxDI4yNSr1u4wQMjUq9buMEocanRScm1pQXh4Um0wMlEra1VrODdvVlR4b00wPVofIh2iQnI4RmJaVXQ4SWJKQkt3aHBQMzN0NUREeXljPWV7p0Bxwj4CYAUSrAEIERKnAQocRXBtUkJ5L2NrV3M4TjNHWEo0alhJODRyeFdzPRIkM2IwNjQ3Y2YtZWExZS00YTYzLWFmNjQtMzljM2ViYzYxZjI2GAAgACgAMJe6y8vPMTikw8vLzzFApMPLy88xShw3TVBtSW1ad1dlNXFxeU5wMlZJa3R0dHZJd289Wh4iHE5KenRjZFZsTmliZW15YWVQOXNFOWY3cWx1ST1lAAAAAMI+AmAFEo4BCAESiQEKHHl4Si82ZnZrZWNyN2twNUVRekI0dFdMcGRiRT0SJDVmYTYxYTdiLWI5ZDAtNWU2OS1iMzZhLWM0ODg2OWMzNTZiYhgAIAAoADCiiP3xhi844aXTw+0vQOGl08PtL0ocYVJDV0xnaEY5YjVJbnFLSUR2dUovanZRa0ZjPVoAZQAAAADCPgJgADAAOAA=",
+   "version": 1
+}

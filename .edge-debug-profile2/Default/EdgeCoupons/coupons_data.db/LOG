@@ -1,0 +1,5 @@
+2026/05/06-14:07:59.464 452c Creating DB C:\Users\Marck\Documents\GitHub\nieuwontwerpvoorvb\.edge-debug-profile2\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/05/06-14:07:59.477 452c Reusing MANIFEST C:\Users\Marck\Documents\GitHub\nieuwontwerpvoorvb\.edge-debug-profile2\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/05/06-14:08:01.149 8f14 Level-0 table #5: started
+2026/05/06-14:08:01.158 8f14 Level-0 table #5: 682148 bytes OK
+2026/05/06-14:08:01.161 8f14 Delete type=0 #3

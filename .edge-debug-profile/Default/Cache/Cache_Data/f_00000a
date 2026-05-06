@@ -1,0 +1,180 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/HandTracking/Cursor.tsx");import __vite__cjsImport0_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=fc06bc8e"; const jsxDEV = __vite__cjsImport0_react_jsxDevRuntime["jsxDEV"];
+var _s = $RefreshSig$();
+import __vite__cjsImport1_react from "/node_modules/.vite/deps/react.js?v=fc06bc8e"; const useEffect = __vite__cjsImport1_react["useEffect"]; const useState = __vite__cjsImport1_react["useState"];
+import { motion, AnimatePresence } from "/node_modules/.vite/deps/motion_react.js?v=081c0daf";
+import { useKiosk } from "/src/context/KioskContext.tsx";
+import { THEME } from "/src/constants.ts";
+export const Cursor = () => {
+  _s();
+  const { gesture, setGesture } = useKiosk();
+  const [isHovering, setIsHovering] = useState(false);
+  const [progress, setProgress] = useState(0);
+  useEffect(() => {
+    let interval;
+    if (gesture.activeHoverId) {
+      setIsHovering(true);
+      const startTime = Date.now();
+      interval = setInterval(() => {
+        const elapsed = Date.now() - startTime;
+        const currentProgress = Math.min(elapsed / THEME.animation.hoverDuration, 1);
+        setProgress(currentProgress);
+        if (currentProgress === 1) {
+          const element = document.getElementById(gesture.activeHoverId);
+          if (element) {
+            element.click();
+            setGesture((prev) => ({ ...prev, activeHoverId: null }));
+          }
+        }
+      }, 16);
+    } else {
+      setIsHovering(false);
+      setProgress(0);
+    }
+    return () => clearInterval(interval);
+  }, [gesture.activeHoverId, setGesture]);
+  return /* @__PURE__ */ jsxDEV(
+    "div",
+    {
+      className: "fixed inset-0 pointer-events-none z-[100]",
+      style: {
+        transform: `translate(${gesture.cursorPos.x * 100}vw, ${gesture.cursorPos.y * 100}vh)`
+      },
+      children: /* @__PURE__ */ jsxDEV(
+        motion.div,
+        {
+          className: "relative -translate-x-1/2 -translate-y-1/2",
+          animate: {
+            scale: gesture.isPinching ? 0.8 : 1
+          },
+          children: [
+            /* @__PURE__ */ jsxDEV("div", { className: "relative flex items-center justify-center", children: [
+              /* @__PURE__ */ jsxDEV("div", { className: "w-16 h-16 border-2 border-white/30 rounded-full flex items-center justify-center" }, void 0, false, {
+                fileName: "C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx",
+                lineNumber: 53,
+                columnNumber: 13
+              }, this),
+              /* @__PURE__ */ jsxDEV("div", { className: "absolute w-12 h-12 border-2 border-white rounded-full flex items-center justify-center", children: /* @__PURE__ */ jsxDEV("div", { className: "w-2 h-2 bg-white rounded-full shadow-[0_0_10px_white]" }, void 0, false, {
+                fileName: "C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx",
+                lineNumber: 57,
+                columnNumber: 17
+              }, this) }, void 0, false, {
+                fileName: "C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx",
+                lineNumber: 56,
+                columnNumber: 13
+              }, this),
+              /* @__PURE__ */ jsxDEV(AnimatePresence, { children: isHovering && /* @__PURE__ */ jsxDEV(
+                motion.div,
+                {
+                  initial: { opacity: 0, x: 20 },
+                  animate: { opacity: 1, x: 40 },
+                  exit: { opacity: 0, x: 20 },
+                  className: "absolute left-full bg-black/80 backdrop-blur-md px-3 py-1 rounded border border-white/20 whitespace-nowrap",
+                  children: /* @__PURE__ */ jsxDEV("span", { className: "text-[10px] font-bold tracking-widest text-white uppercase", children: [
+                    "Hovering ",
+                    (progress * 2).toFixed(1),
+                    "s"
+                  ] }, void 0, true, {
+                    fileName: "C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx",
+                    lineNumber: 69,
+                    columnNumber: 21
+                  }, this)
+                },
+                void 0,
+                false,
+                {
+                  fileName: "C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx",
+                  lineNumber: 63,
+                  columnNumber: 13
+                },
+                this
+              ) }, void 0, false, {
+                fileName: "C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx",
+                lineNumber: 61,
+                columnNumber: 13
+              }, this)
+            ] }, void 0, true, {
+              fileName: "C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx",
+              lineNumber: 51,
+              columnNumber: 9
+            }, this),
+            isHovering && /* @__PURE__ */ jsxDEV("svg", { className: "absolute -inset-8 w-16 h-16 -rotate-90", children: /* @__PURE__ */ jsxDEV(
+              motion.circle,
+              {
+                cx: "32",
+                cy: "32",
+                r: "28",
+                fill: "none",
+                stroke: "#ff1e1e",
+                strokeWidth: "2",
+                strokeDasharray: "175.92",
+                strokeDashoffset: 175.92 * (1 - progress),
+                strokeLinecap: "round",
+                initial: { strokeDashoffset: 175.92 },
+                animate: { filter: "drop-shadow(0 0 8px #ff1e1e)" }
+              },
+              void 0,
+              false,
+              {
+                fileName: "C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx",
+                lineNumber: 80,
+                columnNumber: 13
+              },
+              this
+            ) }, void 0, false, {
+              fileName: "C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx",
+              lineNumber: 79,
+              columnNumber: 9
+            }, this)
+          ]
+        },
+        void 0,
+        true,
+        {
+          fileName: "C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx",
+          lineNumber: 44,
+          columnNumber: 7
+        },
+        this
+      )
+    },
+    void 0,
+    false,
+    {
+      fileName: "C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx",
+      lineNumber: 38,
+      columnNumber: 5
+    },
+    this
+  );
+};
+_s(Cursor, "3Ry0qFrBrrhYETuacArgxHfGTVg=", false, function() {
+  return [useKiosk];
+});
+_c = Cursor;
+var _c;
+$RefreshReg$(_c, "Cursor");
+import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope;
+if (import.meta.hot && !inWebWorker) {
+  if (!window.$RefreshReg$) {
+    throw new Error(
+      "@vitejs/plugin-react can't detect preamble. Something is wrong."
+    );
+  }
+  RefreshRuntime.__hmr_import(import.meta.url).then((currentExports) => {
+    RefreshRuntime.registerExportsForReactRefresh("C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx", currentExports);
+    import.meta.hot.accept((nextExports) => {
+      if (!nextExports) return;
+      const invalidateMessage = RefreshRuntime.validateRefreshBoundaryAndEnqueueUpdate("C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx", currentExports, nextExports);
+      if (invalidateMessage) import.meta.hot.invalidate(invalidateMessage);
+    });
+  });
+}
+function $RefreshReg$(type, id) {
+  return RefreshRuntime.register(type, "C:/Users/Marck/Documents/GitHub/nieuwontwerpvoorvb/src/components/HandTracking/Cursor.tsx " + id);
+}
+function $RefreshSig$() {
+  return RefreshRuntime.createSignatureFunctionForTransform();
+}
+
+//# sourceMappingURL=data:application/json;base64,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QVUsMENBQ2I7QUFBQSxjQUFDLE9BQU87QUFBQSxjQUFQO0FBQUEsZ0JBQ0MsSUFBRztBQUFBLGdCQUNILElBQUc7QUFBQSxnQkFDSCxHQUFFO0FBQUEsZ0JBQ0YsTUFBSztBQUFBLGdCQUNMLFFBQU87QUFBQSxnQkFDUCxhQUFZO0FBQUEsZ0JBQ1osaUJBQWdCO0FBQUEsZ0JBQ2hCLGtCQUFrQixVQUFVLElBQUlFO0FBQUFBLGdCQUNoQyxlQUFjO0FBQUEsZ0JBQ2QsU0FBUyxFQUFFNEIsa0JBQWtCLE9BQU87QUFBQSxnQkFDcEMsU0FBUyxFQUFFQyxRQUFRLCtCQUErQjtBQUFBO0FBQUEsY0FYcEQ7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBLFlBV3NELEtBWnhEO0FBQUE7QUFBQTtBQUFBO0FBQUEsbUJBY0E7QUFBQTtBQUFBO0FBQUEsUUFqREo7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBLE1BbURBO0FBQUE7QUFBQSxJQXpERjtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEsRUEwREE7QUFFSjtBQUFFbEMsR0E1RldELFFBQWdCO0FBQUEsVUFDS0YsUUFBUTtBQUFBO0FBQUEsS0FEN0JFO0FBQWdCLElBQUFvQztBQUFBLGFBQUFBLElBQUEiLCJuYW1lcyI6WyJ1c2VFZmZlY3QiLCJ1c2VTdGF0ZSIsIm1vdGlvbiIsIkFuaW1hdGVQcmVzZW5jZSIsInVzZUtpb3NrIiwiVEhFTUUiLCJDdXJzb3IiLCJfcyIsImdlc3R1cmUiLCJzZXRHZXN0dXJlIiwiaXNIb3ZlcmluZyIsInNldElzSG92ZXJpbmciLCJwcm9ncmVzcyIsInNldFByb2dyZXNzIiwiaW50ZXJ2YWwiLCJhY3RpdmVIb3ZlcklkIiwic3RhcnRUaW1lIiwiRGF0ZSIsIm5vdyIsInNldEludGVydmFsIiwiZWxhcHNlZCIsImN1cnJlbnRQcm9ncmVzcyIsIk1hdGgiLCJtaW4iLCJhbmltYXRpb24iLCJob3ZlckR1cmF0aW9uIiwiZWxlbWVudCIsImRvY3VtZW50IiwiZ2V0RWxlbWVudEJ5SWQiLCJjbGljayIsInByZXYiLCJjbGVhckludGVydmFsIiwidHJhbnNmb3JtIiwiY3Vyc29yUG9zIiwieCIsInkiLCJzY2FsZSIsImlzUGluY2hpbmciLCJvcGFjaXR5IiwidG9GaXhlZCIsInN0cm9rZURhc2hvZmZzZXQiLCJmaWx0ZXIiLCJfYyJdLCJpZ25vcmVMaXN0IjpbXSwic291cmNlcyI6WyJDdXJzb3IudHN4Il0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCBSZWFjdCwgeyB1c2VFZmZlY3QsIHVzZVN0YXRlIH0gZnJvbSAncmVhY3QnO1xyXG5pbXBvcnQgeyBtb3Rpb24sIEFuaW1hdGVQcmVzZW5jZSB9IGZyb20gJ21vdGlvbi9yZWFjdCc7XHJcbmltcG9ydCB7IHVzZUtpb3NrIH0gZnJvbSAnLi4vLi4vY29udGV4dC9LaW9za0NvbnRleHQnO1xyXG5pbXBvcnQgeyBUSEVNRSB9IGZyb20gJy4uLy4uL2NvbnN0YW50cyc7XHJcblxyXG5leHBvcnQgY29uc3QgQ3Vyc29yOiBSZWFjdC5GQyA9ICgpID0+IHtcclxuICBjb25zdCB7IGdlc3R1cmUsIHNldEdlc3R1cmUgfSA9IHVzZUtpb3NrKCk7XHJcbiAgY29uc3QgW2lzSG92ZXJpbmcsIHNldElzSG92ZXJpbmddID0gdXNlU3RhdGUoZmFsc2UpO1xyXG4gIGNvbnN0IFtwcm9ncmVzcywgc2V0UHJvZ3Jlc3NdID0gdXNlU3RhdGUoMCk7XHJcblxyXG4gIHVzZUVmZmVjdCgoKSA9PiB7XHJcbiAgICBsZXQgaW50ZXJ2YWw6IGFueTtcclxuICAgIGlmIChnZXN0dXJlLmFjdGl2ZUhvdmVySWQpIHtcclxuICAgICAgc2V0SXNIb3ZlcmluZyh0cnVlKTtcclxuICAgICAgY29uc3Qgc3RhcnRUaW1lID0gRGF0ZS5ub3coKTtcclxuICAgICAgaW50ZXJ2YWwgPSBzZXRJbnRlcnZhbCgoKSA9PiB7XHJcbiAgICAgICAgY29uc3QgZWxhcHNlZCA9IERhdGUubm93KCkgLSBzdGFydFRpbWU7XHJcbiAgICAgICAgY29uc3QgY3VycmVudFByb2dyZXNzID0gTWF0aC5taW4oZWxhcHNlZCAvIFRIRU1FLmFuaW1hdGlvbi5ob3ZlckR1cmF0aW9uLCAxKTtcclxuICAgICAgICBzZXRQcm9ncmVzcyhjdXJyZW50UHJvZ3Jlc3MpO1xyXG4gICAgICAgIFxyXG4gICAgICAgIGlmIChjdXJyZW50UHJvZ3Jlc3MgPT09IDEpIHtcclxuICAgICAgICAgIC8vIFRyaWdnZXIgY2xpY2sgbG9naWMgaWYgbmVlZGVkIGZyb20gaGVyZSBvciB2aWEgY29udGV4dFxyXG4gICAgICAgICAgY29uc3QgZWxlbWVudCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKGdlc3R1cmUuYWN0aXZlSG92ZXJJZCEpO1xyXG4gICAgICAgICAgaWYgKGVsZW1lbnQpIHtcclxuICAgICAgICAgICAgZWxlbWVudC5jbGljaygpO1xyXG4gICAgICAgICAgICBzZXRHZXN0dXJlKHByZXYgPT4gKHsgLi4ucHJldiwgYWN0aXZlSG92ZXJJZDogbnVsbCB9KSk7XHJcbiAgICAgICAgICB9XHJcbiAgICAgICAgfVxyXG4gICAgICB9LCAxNik7XHJcbiAgICB9IGVsc2Uge1xyXG4gICAgICBzZXRJc0hvdmVyaW5nKGZhbHNlKTtcclxuICAgICAgc2V0UHJvZ3Jlc3MoMCk7XHJcbiAgICB9XHJcbiAgICByZXR1cm4gKCkgPT4gY2xlYXJJbnRlcnZhbChpbnRlcnZhbCk7XHJcbiAgfSwgW2dlc3R1cmUuYWN0aXZlSG92ZXJJZCwgc2V0R2VzdHVyZV0pO1xyXG5cclxuICByZXR1cm4gKFxyXG4gICAgPGRpdiBcclxuICAgICAgY2xhc3NOYW1lPVwiZml4ZWQgaW5zZXQtMCBwb2ludGVyLWV2ZW50cy1ub25lIHotWzEwMF1cIlxyXG4gICAgICBzdHlsZT17e1xyXG4gICAgICAgIHRyYW5zZm9ybTogYHRyYW5zbGF0ZSgke2dlc3R1cmUuY3Vyc29yUG9zLnggKiAxMDB9dncsICR7Z2VzdHVyZS5jdXJzb3JQb3MueSAqIDEwMH12aClgXHJcbiAgICAgIH19XHJcbiAgICA+XHJcbiAgICAgIDxtb3Rpb24uZGl2IFxyXG4gICAgICAgIGNsYXNzTmFtZT1cInJlbGF0aXZlIC10cmFuc2xhdGUteC0xLzIgLXRyYW5zbGF0ZS15LTEvMlwiXHJcbiAgICAgICAgYW5pbWF0ZT17e1xyXG4gICAgICAgICAgc2NhbGU6IGdlc3R1cmUuaXNQaW5jaGluZyA/IDAuOCA6IDEsXHJcbiAgICAgICAgfX1cclxuICAgICAgPlxyXG4gICAgICAgIHsvKiBNYWluIEN1cnNvciBWaXN1YWxzICovfVxyXG4gICAgICAgIDxkaXYgY2xhc3NOYW1lPVwicmVsYXRpdmUgZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXJcIj5cclxuICAgICAgICAgICAgey8qIE91dGVyIFJpbmcgKi99XHJcbiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwidy0xNiBoLTE2IGJvcmRlci0yIGJvcmRlci13aGl0ZS8zMCByb3VuZGVkLWZ1bGwgZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXJcIiAvPlxyXG4gICAgICAgICAgICBcclxuICAgICAgICAgICAgey8qIElubmVyIFJpbmcgKyBQb2ludCAqL31cclxuICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJhYnNvbHV0ZSB3LTEyIGgtMTIgYm9yZGVyLTIgYm9yZGVyLXdoaXRlIHJvdW5kZWQtZnVsbCBmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlclwiPlxyXG4gICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJ3LTIgaC0yIGJnLXdoaXRlIHJvdW5kZWQtZnVsbCBzaGFkb3ctWzBfMF8xMHB4X3doaXRlXVwiIC8+XHJcbiAgICAgICAgICAgIDwvZGl2PlxyXG5cclxuICAgICAgICAgICAgey8qIEhvdmVyIERhdGEgVGFnICovfVxyXG4gICAgICAgICAgICA8QW5pbWF0ZVByZXNlbmNlPlxyXG4gICAgICAgICAgICAgICAge2lzSG92ZXJpbmcgJiYgKFxyXG4gICAgICAgICAgICAgICAgPG1vdGlvbi5kaXYgXHJcbiAgICAgICAgICAgICAgICAgICAgaW5pdGlhbD17eyBvcGFjaXR5OiAwLCB4OiAyMCB9fVxyXG4gICAgICAgICAgICAgICAgICAgIGFuaW1hdGU9e3sgb3BhY2l0eTogMSwgeDogNDAgfX1cclxuICAgICAgICAgICAgICAgICAgICBleGl0PXt7IG9wYWNpdHk6IDAsIHg6IDIwIH19XHJcbiAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPVwiYWJzb2x1dGUgbGVmdC1mdWxsIGJnLWJsYWNrLzgwIGJhY2tkcm9wLWJsdXItbWQgcHgtMyBweS0xIHJvdW5kZWQgYm9yZGVyIGJvcmRlci13aGl0ZS8yMCB3aGl0ZXNwYWNlLW5vd3JhcFwiXHJcbiAgICAgICAgICAgICAgICA+XHJcbiAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPVwidGV4dC1bMTBweF0gZm9udC1ib2xkIHRyYWNraW5nLXdpZGVzdCB0ZXh0LXdoaXRlIHVwcGVyY2FzZVwiPlxyXG4gICAgICAgICAgICAgICAgICAgICAgICBIb3ZlcmluZyB7KHByb2dyZXNzICogMikudG9GaXhlZCgxKX1zXHJcbiAgICAgICAgICAgICAgICAgICAgPC9zcGFuPlxyXG4gICAgICAgICAgICAgICAgPC9tb3Rpb24uZGl2PlxyXG4gICAgICAgICAgICAgICAgKX1cclxuICAgICAgICAgICAgPC9BbmltYXRlUHJlc2VuY2U+XHJcbiAgICAgICAgPC9kaXY+XHJcblxyXG4gICAgICAgIHsvKiBMb2FkaW5nIFJpbmcgKE92ZXJsYXkpICovfVxyXG4gICAgICAgIHtpc0hvdmVyaW5nICYmIChcclxuICAgICAgICAgIDxzdmcgY2xhc3NOYW1lPVwiYWJzb2x1dGUgLWluc2V0LTggdy0xNiBoLTE2IC1yb3RhdGUtOTBcIj5cclxuICAgICAgICAgICAgPG1vdGlvbi5jaXJjbGVcclxuICAgICAgICAgICAgICBjeD1cIjMyXCJcclxuICAgICAgICAgICAgICBjeT1cIjMyXCJcclxuICAgICAgICAgICAgICByPVwiMjhcIlxyXG4gICAgICAgICAgICAgIGZpbGw9XCJub25lXCJcclxuICAgICAgICAgICAgICBzdHJva2U9XCIjZmYxZTFlXCJcclxuICAgICAgICAgICAgICBzdHJva2VXaWR0aD1cIjJcIlxyXG4gICAgICAgICAgICAgIHN0cm9rZURhc2hhcnJheT1cIjE3NS45MlwiXHJcbiAgICAgICAgICAgICAgc3Ryb2tlRGFzaG9mZnNldD17MTc1LjkyICogKDEgLSBwcm9ncmVzcyl9XHJcbiAgICAgICAgICAgICAgc3Ryb2tlTGluZWNhcD1cInJvdW5kXCJcclxuICAgICAgICAgICAgICBpbml0aWFsPXt7IHN0cm9rZURhc2hvZmZzZXQ6IDE3NS45MiB9fVxyXG4gICAgICAgICAgICAgIGFuaW1hdGU9e3sgZmlsdGVyOiAnZHJvcC1zaGFkb3coMCAwIDhweCAjZmYxZTFlKScgfX1cclxuICAgICAgICAgICAgLz5cclxuICAgICAgICAgIDwvc3ZnPlxyXG4gICAgICAgICl9XHJcbiAgICAgIDwvbW90aW9uLmRpdj5cclxuICAgIDwvZGl2PlxyXG4gICk7XHJcbn07XHJcbiJdLCJmaWxlIjoiQzovVXNlcnMvTWFyY2svRG9jdW1lbnRzL0dpdEh1Yi9uaWV1d29udHdlcnB2b29ydmIvc3JjL2NvbXBvbmVudHMvSGFuZFRyYWNraW5nL0N1cnNvci50c3gifQ==
